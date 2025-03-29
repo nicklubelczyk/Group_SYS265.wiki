@@ -1,5 +1,5 @@
 ### Description
-This our second Windows Server, running Server 2019 Core. The main purpose of this machine is to work as redundancy for DC1 in the event that it goes offline.
+This is 1 of our Windows Server Machines, running Server 2019 Core. It is used to manage AD DS as the domain controller.
 
 ### Network Info
 Hostname: DC1-WEAKLINK
