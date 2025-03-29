@@ -2,4 +2,5 @@
 created by Nick Lubelczyk, Michael Sargent, and Luc Evans
 
 ## Local Machines
-Documentation of the machines in our environment
+Documentation of the machines in our environment]
+* 
