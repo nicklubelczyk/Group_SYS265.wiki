@@ -1,5 +1,5 @@
 ### Description
-This is the [<img src=’https://simpleicons.org/icons/activision.svg' alt=’github’ height=’40'>]
+This is the 
 
 ### Network Info
 Hostname: DC1-WEAKLINK
