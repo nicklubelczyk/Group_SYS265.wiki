@@ -4,4 +4,4 @@ created by Nick Lubelczyk, Michael Sargent, and Luc Evans
 ## Local Machines
 Documentation of the machines in our environment
 * [Firewall](https://github.com/nicklubelczyk/Group_SYS265/wiki/Firewall)
-* 
+* [DC1](https://github.com/nicklubelczyk/Group_SYS265/wiki/DC-Server-1)
