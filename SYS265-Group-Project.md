@@ -1,2 +1,5 @@
 # Welcome to the SYS265 Group Project Wiki
 created by Nick Lubelczyk, Michael Sargent, and Luc Evans
+
+## Local Machines
+Documentation of the machines in our environment
