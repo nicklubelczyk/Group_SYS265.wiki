@@ -1,1 +1,1 @@
-![](https://imgur.com/RUW0zMG)
+![Server Configuration](https://imgur.com/RUW0zMG)
