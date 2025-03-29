@@ -1,5 +1,5 @@
 ### Description
-This is the 
+This is 1 of our Windows Server Machines, running Server 2019 Core. It is used to manage AD DS as the domain controller.
 
 ### Network Info
 Hostname: DC1-WEAKLINK
