@@ -7,3 +7,9 @@ Hostname: fw01-weaklink
 LAN IP: 172.16.1.2
 
 WAN IP: 10.0.17.25
+
+```
+This is a code block
+It has a different background color
+But doesn't support markdown formatting inside
+```
