@@ -20,3 +20,7 @@ But doesn't support markdown formatting inside
 > It creates a slightly shaded box with a vertical line on the left
 > 
 > You can include **formatted text** inside
+
+---
+***
+___
