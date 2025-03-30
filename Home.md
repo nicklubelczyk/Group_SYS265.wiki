@@ -1,7 +1,7 @@
 # Welcome to the SYS265 Group Project Wiki
 created by Nick Lubelczyk, Michael Sargent, and Luc Evans
 ___
-## [RVTM](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM)
+### [RVTM](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM)
 ___
 ## Local Machines
 Documentation of the machines in our environment
