@@ -12,7 +12,10 @@ WAN IP: 10.0.17.25
 This is a code block
 It has a different background color
 But doesn't support markdown formatting inside
-```> This is a blockquote in GitHub
+```
+
+
+> This is a blockquote in GitHub
 > 
 > It creates a slightly shaded box with a vertical line on the left
 > 
