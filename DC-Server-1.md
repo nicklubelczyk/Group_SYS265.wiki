@@ -5,7 +5,7 @@ This is 1 of our Windows Server Machines, running Server 2019 Core. It is used t
 ```
 Hostname: DC1-WEAKLINK
 
-LAN IP: 172.16.1.13
+LAN IP: 172.16.1.12
 
 Subnet: 255.255.255.0
 
