@@ -3,7 +3,7 @@ This is 1 of our Windows Workstation Machines. It is used mostly just to test gr
 
 ### Network Info
 ```
-Hostname: MGMT1-WEAKLINK
+Hostname: WKS1-WEAKLINK
 
 LAN IP: 172.16.1.100
 
