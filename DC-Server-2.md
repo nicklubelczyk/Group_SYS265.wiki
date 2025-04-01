@@ -5,7 +5,7 @@ This our second Windows Server, running Server 2019 Core. The main purpose of th
 ```
 Hostname: DC2-WEAKLINK
 
-LAN IP: 172.16.1.12
+LAN IP: 172.16.1.13
 
 Subnet: 255.255.255.0
 
