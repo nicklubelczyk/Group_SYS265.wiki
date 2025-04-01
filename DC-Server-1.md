@@ -11,5 +11,3 @@ Subnet: 255.255.255.0
 
 Gateway: 172.16.1.2
 ```
-
-![](https://i.imgur.com/Y0sFhRv.png)
