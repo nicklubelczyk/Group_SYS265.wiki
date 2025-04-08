@@ -1,5 +1,5 @@
 ### Description
-This is 1 of our Windows Server Machines, running Server 2019 Core. It is used to control AD DS as the domain controller.
+This is 1 of our Windows Server Machines, running Server 2019 Core. It is used to control AD DS as the domain controller and DNS
 
 ### Network Info
 ```
