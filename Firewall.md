@@ -8,4 +8,6 @@ Hostname: fw01-weaklink
 LAN IP: 172.16.1.2
 
 WAN IP: 10.0.17.25
+
+OS: PFSense FreeBSD
 ```
