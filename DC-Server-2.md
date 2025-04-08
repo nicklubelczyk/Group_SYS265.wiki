@@ -3,7 +3,7 @@ This our second Windows Server, running Server 2019 Core. The main purpose of th
 
 ### Network Info
 ```
-Hostname: DC2-WEAKLINK
+Hostname: dc2-weaklink
 
 LAN IP: 172.16.1.13
 
