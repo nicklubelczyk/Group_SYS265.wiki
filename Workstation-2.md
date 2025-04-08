@@ -5,7 +5,7 @@ This is 1 of our Windows Workstation Machines. It is used mostly just to test gr
 ```
 Hostname: WKS2-WEAKLINK
 
-LAN IP: 172.16.1.101
+LAN IP: 172.16.1.100-150 (DHCP Scope)
 
 Subnet: 255.255.255.0
 
