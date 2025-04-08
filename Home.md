@@ -11,6 +11,7 @@ Documentation of the machines in our environment
 * [Workstation 1](https://github.com/nicklubelczyk/Group_SYS265/wiki/Workstation-1)
 * [Workstation 2](https://github.com/nicklubelczyk/Group_SYS265/wiki/Workstation-2)
 * [Management 1](https://github.com/nicklubelczyk/Group_SYS265/wiki/Management-Server-1)
+* [Management 2](https://github.com/nicklubelczyk/Group_SYS265/wiki/Management-Server-2)
 
 ## Milestones
 Documentation of each of our Milestones and the work that was completed in order to keep track of what we've progressed so far.
