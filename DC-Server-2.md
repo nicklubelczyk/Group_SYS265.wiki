@@ -10,4 +10,6 @@ LAN IP: 172.16.1.13
 Subnet: 255.255.255.0
 
 Gateway: 172.16.1.2
+
+OS: Windows Server 2019 Core
 ```
