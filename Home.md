@@ -10,6 +10,7 @@ Documentation of the machines in our environment
 * [DC2](https://github.com/nicklubelczyk/Group_SYS265/wiki/DC-Server-2)
 * [Workstation 1](https://github.com/nicklubelczyk/Group_SYS265/wiki/Workstation-1)
 * [Workstation 2](https://github.com/nicklubelczyk/Group_SYS265/wiki/Workstation-2)
+* [Util](https://github.com/nicklubelczyk/Group_SYS265/wiki/Util)
 * [Management 1](https://github.com/nicklubelczyk/Group_SYS265/wiki/Management-Server-1)
 * [Management 2](https://github.com/nicklubelczyk/Group_SYS265/wiki/Management-Server-2)
 
