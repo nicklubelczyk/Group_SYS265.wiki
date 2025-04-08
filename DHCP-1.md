@@ -3,7 +3,7 @@ Rocky linux machine in our environment that controls the issuing of IP addresses
 
 ### Network Info
 ```
-Hostname: DHCP1-WEAKLINK
+Hostname: dhcp1-weaklink
 LAN IP: 172.16.1.10
 Subnet: 255.255.255.0
 Gateway: 172.16.1.2
