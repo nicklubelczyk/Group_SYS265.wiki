@@ -3,7 +3,7 @@ This is 1 of our Windows Server Machines, running Server 2019 GUI. It is used to
 
 ### Network Info
 ```
-Hostname: MGMT1-WEAKLINK
+Hostname: mgmt1-weaklink
 LAN IP: 172.16.1.14
 Subnet: 255.255.255.0
 Gateway: 172.16.1.2
