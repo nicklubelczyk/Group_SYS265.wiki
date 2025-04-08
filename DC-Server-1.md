@@ -3,7 +3,7 @@ This is 1 of our Windows Server Machines, running Server 2019 Core. It is used t
 
 ### Network Info
 ```
-Hostname: DC1-WEAKLINK
+Hostname: dc1-weaklink
 
 LAN IP: 172.16.1.12
 
