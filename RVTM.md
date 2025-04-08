@@ -1,6 +1,6 @@
 | # | Requirement | Test |
 | --- | --- | --- |
-| 1 | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1. | |
+| 1 | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1. |[1](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-1) |
 | 1.1 | Connectivity test for Milestone 1. WKS1, WKS2, and MGMT1 should be able to get to internet resources via firewall. | |
 | 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. Ipconfig/release and /renew from W1 and show ip information. | |
 | 2.2 | Prove redundancy of DHCP services to your LAN. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1. | |
