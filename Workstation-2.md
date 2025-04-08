@@ -10,4 +10,6 @@ LAN IP: 172.16.1.101
 Subnet: 255.255.255.0
 
 Gateway: 172.16.1.2
+
+OS: Windows 10
 ```
