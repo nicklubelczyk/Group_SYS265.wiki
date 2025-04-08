@@ -1,0 +1,11 @@
+### Description
+Rocky linux machine in our environment that controls the issuing of IP addresses for the workstation machines using DHCP. The scope of IPs it issues is 172.16.1.100-150.
+
+### Network Info
+```
+Hostname: DHCP1-WEAKLINK
+LAN IP: 172.16.1.10
+Subnet: 255.255.255.0
+Gateway: 172.16.1.2
+OS: Rocky Linux 7
+```
