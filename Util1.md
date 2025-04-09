@@ -3,7 +3,7 @@ This is a linux machine that we have no purpose currently of. It runs rocky linu
 
 ### Network Info
 ```
-Hostname: util-weaklink
+Hostname: util1-weaklink
 
 LAN IP: 172.16.1.15
 
