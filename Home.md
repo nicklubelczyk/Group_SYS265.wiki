@@ -22,5 +22,5 @@ Documentation of each of our Milestones and the work that was completed in order
 * [Milestone 2](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-2-Check%E2%80%90in)
 
 ## Milestones Videos
-Video Documentation of the completion of each deliverable and the testing for out RVTM.
+Video Documentation of the completion of each deliverable, and the testing for out RVTM.
 * [Milestone Videos](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
