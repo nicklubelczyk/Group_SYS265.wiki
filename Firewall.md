@@ -3,7 +3,7 @@ This machine is the firewall for our environment, allowing machines to use it as
 
 ### Network Info
 ```
-Hostname: fw01-weaklink
+Hostname: fw1-weaklink
 
 LAN IP: 172.16.1.2
 
