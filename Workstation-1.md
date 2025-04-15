@@ -1,7 +1,7 @@
-### Description
+## Description
 This is 1 of our Windows Workstation Machines. It is used mostly just to test group policy and ansible deployment, as well as validating changes we make to the network.
 
-### Network Info
+## Network Info
 ```
 Hostname: wks1-weaklink
 
