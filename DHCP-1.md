@@ -9,3 +9,6 @@ Subnet: 255.255.255.0
 Gateway: 172.16.1.2
 OS: Rocky Linux 7
 ```
+
+![](https://i.imgur.com/SsgqJxX.png)
+![](https://i.imgur.com/c1YprUj.png)
