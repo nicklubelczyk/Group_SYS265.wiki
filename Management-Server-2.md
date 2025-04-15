@@ -1,7 +1,7 @@
-### Description
+## Description
 This machine works as our ansible controller that executes playbooks, running ubuntu linux. It is not redundant with Management 1.
 
-### Network Info
+## Network Info
 ```
 Hostname: mgmt2-weaklink
 LAN IP: 172.16.1.20
