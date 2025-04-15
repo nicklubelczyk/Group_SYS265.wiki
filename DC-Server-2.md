@@ -13,3 +13,4 @@ Gateway: 172.16.1.2
 
 OS: Windows Server 2019 Core
 ```
+![](https://i.imgur.com/ygZLp9i.png)
