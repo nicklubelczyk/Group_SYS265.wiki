@@ -9,3 +9,4 @@ Subnet: 255.255.255.0
 Gateway: 172.16.1.2
 OS: Ubuntu Server
 ```
+![](https://i.imgur.com/lU7eQGi.png)
