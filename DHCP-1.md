@@ -1,7 +1,7 @@
-### Description
+## Description
 Rocky linux machine in our environment that controls the issuing of IP addresses for the workstation machines using DHCP. The scope of IPs it issues is 172.16.1.100-150.
 
-### Network Info
+## Network Info
 ```
 Hostname: dhcp1-weaklink
 LAN IP: 172.16.1.10
@@ -11,6 +11,6 @@ OS: Rocky Linux 7
 ```
 
 ![](https://i.imgur.com/SsgqJxX.png)
-### Configuration File
+## Configuration File
 This is the dhcp.conf file found at /etc/dhcp/dhcpd.conf, which holds all our selected settings for dhcp.
 ![](https://i.imgur.com/c1YprUj.png)
