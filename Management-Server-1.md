@@ -9,3 +9,5 @@ Subnet: 255.255.255.0
 Gateway: 172.16.1.2
 OS: Windows Server 2019 GUI
 ```
+
+![](https://i.imgur.com/gUkQNFe.png)
