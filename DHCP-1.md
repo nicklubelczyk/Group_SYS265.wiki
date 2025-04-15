@@ -11,4 +11,6 @@ OS: Rocky Linux 7
 ```
 
 ![](https://i.imgur.com/SsgqJxX.png)
+### Configuration File
+This is the dhcp.conf file found at /etc/dhcp/dhcpd.conf, which holds all our selected settings for dhcp.
 ![](https://i.imgur.com/c1YprUj.png)
