@@ -1,7 +1,7 @@
-### Description
+## Description
 This machine is the firewall for our environment, allowing machines to use it as a gateway to the internet. It is running pfSense 2.5.2 OS, which is based off of FreeBSD.
 
-### Network Info
+## Network Info
 ```
 Hostname: fw1-weaklink
 
@@ -11,5 +11,5 @@ WAN IP: 10.0.17.25
 
 OS: PFSense FreeBSD
 ```
-### Configuration Settings
+## Configuration Settings
 ![](https://i.imgur.com/wJYYrQ8.png)
