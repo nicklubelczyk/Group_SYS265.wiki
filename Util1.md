@@ -13,3 +13,4 @@ Gateway: 172.16.1.2
 
 OS: Rocky Linux 7
 ```
+![](https://i.imgur.com/XS5Xldk.png)
