@@ -4,9 +4,13 @@ Rocky linux machine in our environment that controls the issuing of IP addresses
 ## Network Info
 ```
 Hostname: dhcp1-weaklink
+
 LAN IP: 172.16.1.10
+
 Subnet: 255.255.255.0
+
 Gateway: 172.16.1.2
+
 OS: Rocky Linux 7
 ```
 ## Service Status
