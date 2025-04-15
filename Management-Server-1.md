@@ -1,7 +1,7 @@
-### Description
+## Description
 This is 1 of our Windows Server Machines, running Server 2019 GUI. It is used to manage to the other DC servers using a GUI, as the DC machines only use command line.
 
-### Network Info
+## Network Info
 ```
 Hostname: mgmt1-weaklink
 LAN IP: 172.16.1.14
