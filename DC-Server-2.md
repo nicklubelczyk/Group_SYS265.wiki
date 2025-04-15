@@ -1,7 +1,7 @@
-### Description
+## Description
 This our second Windows Server, running Server 2019 Core. The main purpose of this machine is to work as redundancy for DC1 in the event that it goes offline.
 
-### Network Info
+## Network Info
 ```
 Hostname: dc2-weaklink
 
