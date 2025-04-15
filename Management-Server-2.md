@@ -4,9 +4,13 @@ This machine works as our ansible controller that executes playbooks, running ub
 ## Network Info
 ```
 Hostname: mgmt2-weaklink
+
 LAN IP: 172.16.1.20
+
 Subnet: 255.255.255.0
+
 Gateway: 172.16.1.2
+
 OS: Ubuntu Server
 ```
 ![](https://i.imgur.com/lU7eQGi.png)
