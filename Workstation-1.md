@@ -13,3 +13,4 @@ Gateway: 172.16.1.2
 
 OS: Windows 10
 ```
+![](https://i.imgur.com/IOxe3XP.png)
