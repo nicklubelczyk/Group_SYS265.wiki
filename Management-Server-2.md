@@ -10,3 +10,4 @@ Gateway: 172.16.1.2
 OS: Ubuntu Server
 ```
 ![](https://i.imgur.com/lU7eQGi.png)
+![](https://i.imgur.com/lOjvN3P.png)
