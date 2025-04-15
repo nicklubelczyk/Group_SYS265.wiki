@@ -1,7 +1,7 @@
-### Description
+## Description
 This is a linux machine that we have no purpose currently of. It runs rocky linux, and is like the workstation pc's that just show our ability to apply group policy or ansible controllers. It is domain joined using realm.
 
-### Network Info
+## Network Info
 ```
 Hostname: util1-weaklink
 
