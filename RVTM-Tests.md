@@ -7,5 +7,6 @@ This test proves network connectivity for the machines wks1, wks2, dc1, dc2, and
 ![2](https://i.imgur.com/sKqidxO.png)
 
 ## Test 3
+This test proves that the machines wks1 and wks2 are domain joined, because if they were local accounts it would stay DESKTOP instead of weaklink. If you want to see the test in action, watch our video [here]
 ![3](https://i.imgur.com/44jvM9X.png)
 ![3.1](https://i.imgur.com/tka1Bd9.png)
