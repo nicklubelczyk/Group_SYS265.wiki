@@ -14,3 +14,7 @@ This test proves that the machines wks1 and wks2 are domain joined, because if t
 ## Test 4
 This test proves that the workstation machines can get IPs dynamically from DHCP1 and DHCP2, as you can see from the DHCP Server ip address. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/i84m4Ty.png)
+
+## Test 5
+This test proves that when DHCP1 server is offline, DHCP2 is able to provide an IP to a workstation. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
+![](https://i.imgur.com/gYmxVVi.png)![](https://i.imgur.com/TusGCCJ.png)
