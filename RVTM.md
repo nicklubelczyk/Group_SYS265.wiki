@@ -5,7 +5,7 @@
 | 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. |4,5|
 | 2.1 | Prove redundancy of DHCP services to your LAN. |4,5|
 | 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | |
-| 3.1 | The ansible controller and nodes are configured, which includes mgmt2, dhcp1, and dhcp2. |[6](https://i.imgur.com/4vHPj3G.png) |
+| 3.1 | The ansible controller and nodes are configured, which includes mgmt2, dhcp1, and dhcp2. |[6](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-6) |
 | 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook. | |
 | 4.1 | Prove Util is domain joined using realm. | |
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all Windows systems to the domain and at least one of your Linux systems. | |
