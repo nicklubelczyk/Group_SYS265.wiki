@@ -18,3 +18,7 @@ This test proves that the workstation machines can get IPs dynamically from DHCP
 ## Test 5
 This test proves that when DHCP1 server is offline, DHCP2 is able to provide an IP to a workstation. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/gYmxVVi.png)![](https://i.imgur.com/TusGCCJ.png)
+
+## Test 6
+This test proves that the ansible controller (mgmt2) is configured and can connect to the machines dhcp2 and dhcp1 through SSH. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
+![](https://i.imgur.com/4vHPj3G.png)
