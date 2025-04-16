@@ -1,5 +1,5 @@
 ## Test 1
-
+This test proves redundancy between the servers DC1 and DC2, as when we turn off DC1 in vcenter, the machine is still able to resolve dns. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![Test 1](https://i.imgur.com/Yq6U90D.png)
 
 ## Test 2
