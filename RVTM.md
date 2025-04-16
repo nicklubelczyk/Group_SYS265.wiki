@@ -2,8 +2,8 @@
 | --- | --- | --- |
 | 1 | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1. |[1](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-1), [3](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-3)|
 | 1.1 | Connectivity test for Milestone 1. WKS1, WKS2, and MGMT1 should be able to get to internet resources via firewall. |[2](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-2)|
-| 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. | |
-| 2.1 | Prove redundancy of DHCP services to your LAN. | |
+| 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. |4,5|
+| 2.1 | Prove redundancy of DHCP services to your LAN. |4,5|
 | 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | |
 | 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook. | |
 | 4.1 | Prove Util is domain joined using realm. | |
