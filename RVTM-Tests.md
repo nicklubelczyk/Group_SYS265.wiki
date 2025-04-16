@@ -1,7 +1,9 @@
 ## Test 1
+
 ![Test 1](https://i.imgur.com/Yq6U90D.png)
 
 ## Test 2
+This test proves network connectivity for the machines wks1, wks2, dc1, dc2, and fw1. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![2](https://i.imgur.com/sKqidxO.png)
 
 ## Test 3
