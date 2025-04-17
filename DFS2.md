@@ -17,3 +17,4 @@ OS: Windows Server Core 2019
 ## Replication
 This shows that we have replication for Distributed File System service between the 2 redundant machines.
 ![](https://i.imgur.com/8JjdwRY.png)
+![](https://i.imgur.com/la6BXvJ.png)
