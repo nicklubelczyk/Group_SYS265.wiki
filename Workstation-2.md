@@ -13,6 +13,8 @@ Gateway: 172.16.1.2
 
 OS: Windows 10
 ```
+
+## Network Configuration and Domain Configuration
 ![](https://i.imgur.com/IOxe3XP.png)
 ![](https://i.imgur.com/uNh6RxJ.png)
 ![](https://i.imgur.com/vWgt4UO.png)
