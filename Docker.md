@@ -18,3 +18,6 @@ OS: Ubuntu Server
 
 ## Docker-compose.yml
 ![](https://i.imgur.com/RiKgPtO.png)
+
+## Tutorial We Used to Install Plex
+https://medium.com/@faisalmhashem/plex-media-server-on-docker-ubuntu-a3f3753c7990 
