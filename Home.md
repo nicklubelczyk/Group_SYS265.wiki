@@ -16,6 +16,7 @@ Documentation of the machines in our environment
 * [DHCP 2](https://github.com/nicklubelczyk/Group_SYS265/wiki/DHCP-2)
 * [Util1](https://github.com/nicklubelczyk/Group_SYS265/wiki/Util1)
 * [Docker](https://github.com/nicklubelczyk/Group_SYS265/wiki/Docker)
+* [DFS11](https://github.com/nicklubelczyk/Group_SYS265/wiki/DFS1)
 
 ## Milestones
 Documentation of each of our Milestones and the work that was completed in order to keep track of what we've progressed so far.
