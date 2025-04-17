@@ -17,5 +17,5 @@ OS: Windows Server 2019 GUI
 ## List of Servers in Domain
 ![](https://i.imgur.com/gUkQNFe.png)
 
-
+## DNS Configuration
 ![](https://i.imgur.com/SNzxnTi.png)
