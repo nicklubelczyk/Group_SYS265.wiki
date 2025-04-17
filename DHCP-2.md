@@ -16,5 +16,6 @@ OS: Rocky Linux 7
 ## Service Status
 This screenshot shows the running service of dhcpd, confirming it's status.
 ![](https://i.imgur.com/eyv0lSn.png)
+## Configuration File
 This is the dhcp.conf file found at /etc/dhcp/dhcpd.conf, which holds all our selected settings for dhcp. As you can see, this machine is labelled as the secondary dhcp server on the local network.
 ![](https://i.imgur.com/17ubGdf.png)
