@@ -13,5 +13,8 @@ Gateway: 172.16.1.2
 
 OS: Rocky Linux 7
 ```
+
+## Domain Joined Using Realm
+This machine is joined to the windows server domain using realm.
 ![](https://i.imgur.com/XS5Xldk.png)
 ![](https://i.imgur.com/B6w2ctE.png)
