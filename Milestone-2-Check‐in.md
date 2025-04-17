@@ -3,3 +3,6 @@
 
 ## Util Has Joined the Domain
 ![Realm](https://i.imgur.com/F70P9Gt.png)
+
+## Ansible Controller and nodes are configured
+![](https://i.imgur.com/4vHPj3G.png)
