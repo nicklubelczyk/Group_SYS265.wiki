@@ -14,5 +14,6 @@ Gateway: 172.16.1.2
 OS: Windows Server 2019 GUI
 ```
 
+## List of Servers in Domain
 ![](https://i.imgur.com/gUkQNFe.png)
 ![](https://i.imgur.com/SNzxnTi.png)
