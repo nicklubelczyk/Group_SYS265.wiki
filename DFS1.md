@@ -5,7 +5,7 @@ This is 1 of our windows Server Machines, running our Distributed File System se
 ```
 Hostname: DFS1-weaklink
 
-LAN IP: 172.16.1.15
+LAN IP: 172.16.1.16
 
 Subnet: 255.255.255.0
 
