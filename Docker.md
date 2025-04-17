@@ -13,3 +13,5 @@ Gateway: 172.16.1.2
 
 OS: Ubuntu Server
 ```
+## Docker Version and Status
+![](https://i.imgur.com/J2f1x6Q.png)
