@@ -13,3 +13,7 @@ Gateway: 172.16.1.2
 
 OS: Windows Server Core 2019
 ```
+
+## Replication
+This shows that we have replication for Distributed File System service between the 2 redundant machines.
+![](https://i.imgur.com/8JjdwRY.png)
