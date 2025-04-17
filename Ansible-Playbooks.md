@@ -9,3 +9,4 @@
 
 ## User Create Playbook (Windows)
 ![](https://i.imgur.com/KSCD40y.png)
+![](https://i.imgur.com/MWD96yP.png)
