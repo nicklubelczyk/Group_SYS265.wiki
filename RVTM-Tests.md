@@ -28,17 +28,19 @@ This test proves that Util has been successfully added to the domain and can be 
 ![](https://i.imgur.com/F70P9Gt.png)
 
 ## Test 8
+The test proves that MGMT2 is an Ansible controller system that controls our entire domain, with the exception of Windows workstations and the firewall. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/cGkDN31.png)
 
 ## Test 9
+This test shows the install of nginx on util using an ansible playbook. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![image](https://github.com/user-attachments/assets/510c0f22-7efa-4e13-ba51-77f29f3709a2)
 
 ## Test 10
-
+The test below shows MGMT1, DC1, DC2, DFS1, DFS2 and our workstations represented in the Active Directory Infrastructure. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![image](https://github.com/user-attachments/assets/f658d60a-438b-433e-bf18-4a6d75f9068f)
 
 ## Test 11
-The test below shows our Creatd AD security group called linux-admins. We also show here that members of this group are able to sudo to root on linux systems.
+The test below shows our created AD security group called linux-admins. We also show here that members of this group are able to sudo to root on linux systems. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![image](https://github.com/user-attachments/assets/19682faa-bbd1-44f6-a149-062b5ec822bd)
 ![image](https://github.com/user-attachments/assets/ea0bbef2-7114-436d-ac2e-dbd3495c219b)
 
