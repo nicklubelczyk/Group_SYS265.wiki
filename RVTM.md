@@ -4,7 +4,7 @@
 | 1.1 | Connectivity test for Milestone 1. WKS1, WKS2, and MGMT1 should be able to get to internet resources via firewall. |[2](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-2)|
 | 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. |[4](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-4), [5](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-5)|
 | 2.1 | Prove redundancy of DHCP services to your LAN. |[4](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-4), [5](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-5)|
-| 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | |
+| 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. |[8](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-8)|
 | 3.1 | The ansible controller and nodes are configured, which includes mgmt2, dhcp1, and dhcp2. |[6](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-6) |
 | 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook. | |
 | 4.1 | Prove Util is domain joined using realm. |[7](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-7) |
