@@ -53,10 +53,11 @@ This test proves that Util has been successfully added to the domain and can be 
 ![](https://i.imgur.com/L83AKOm.png)
 
 ## Test 16
+The test below shows the ansible playbook we used to install an apt-package, in our case we installed nmap. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/YpYXpXJ.png)
 
 ## Test 17
-The test below shows the ansible playbook we used to install the a yum package, in our case wget. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
+The test below shows the ansible playbook we used to install the a yum package, in our case we installed wget. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/LwUDw5g.png)
 
 ## Test 18
