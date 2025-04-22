@@ -30,6 +30,9 @@ This test proves that Util has been successfully added to the domain and can be 
 ## Test 8
 ![](https://i.imgur.com/cGkDN31.png)
 
+## Test 9
+![image](https://github.com/user-attachments/assets/510c0f22-7efa-4e13-ba51-77f29f3709a2)
+
 ## Test 10
 ![image](https://github.com/user-attachments/assets/f658d60a-438b-433e-bf18-4a6d75f9068f)
 
