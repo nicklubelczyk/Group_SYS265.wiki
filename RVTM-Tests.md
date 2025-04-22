@@ -27,6 +27,8 @@ This test proves that the ansible controller (mgmt2) is configured and can conne
 This test proves that Util has been successfully added to the domain and can be managed by mgmt1.If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/F70P9Gt.png)
 
+## Test 14
+![](https://i.imgur.com/bet4iVJ.png)
 
 ## Test 16
 ![](https://i.imgur.com/YpYXpXJ.png)
