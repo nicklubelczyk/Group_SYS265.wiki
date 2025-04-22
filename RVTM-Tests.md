@@ -56,12 +56,15 @@ This test proves that Util has been successfully added to the domain and can be 
 ![](https://i.imgur.com/YpYXpXJ.png)
 
 ## Test 17
+The test below shows the ansible playbook we used to install the a yum package, in our case wget. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/LwUDw5g.png)
 
 ## Test 18
+Test below shows the ansible playbook we used to add a new Linux local user. We chose the method to use a password. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![image](https://github.com/user-attachments/assets/6802e92e-7c4e-404b-9816-8726e1c2d2c5)
 ![image](https://github.com/user-attachments/assets/fa06b561-3873-49fd-b744-ce50faf3e17d)
 
 ## Test 19
+The test below shows the ansible playbook we used to add a new Windows domain user remotely through ansible. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/KSCD40y.png)
 ![](https://i.imgur.com/MWD96yP.png)
