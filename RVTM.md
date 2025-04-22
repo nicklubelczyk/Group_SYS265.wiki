@@ -14,7 +14,7 @@
 | 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | |
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | |
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | |
-| 11 | Use Ansible to install an apt-package. | |
-| 12 | Use Ansible to install a yum package. | |
-| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | |
-| 14 | Use Ansible to add a new Windows domain user. | |
+| 11 | Use Ansible to install an apt-package. |[16](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-16)|
+| 12 | Use Ansible to install a yum package. |[17](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-17)|
+| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. |[18](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-18)|
+| 14 | Use Ansible to add a new Windows domain user. |[19](https://github.com/nicklubelczyk/Group_SYS265/wiki/RVTM-Tests#test-19)|
