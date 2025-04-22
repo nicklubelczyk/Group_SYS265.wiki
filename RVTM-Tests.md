@@ -34,10 +34,11 @@ This test proves that Util has been successfully added to the domain and can be 
 ![image](https://github.com/user-attachments/assets/510c0f22-7efa-4e13-ba51-77f29f3709a2)
 
 ## Test 10
+
 ![image](https://github.com/user-attachments/assets/f658d60a-438b-433e-bf18-4a6d75f9068f)
 
 ## Test 11
-
+The test below shows our Creatd AD security group called linux-admins. We also show here that members of this group are able to sudo to root on linux systems.
 ![image](https://github.com/user-attachments/assets/19682faa-bbd1-44f6-a149-062b5ec822bd)
 ![image](https://github.com/user-attachments/assets/ea0bbef2-7114-436d-ac2e-dbd3495c219b)
 
