@@ -40,13 +40,16 @@ This test proves that Util has been successfully added to the domain and can be 
 ![image](https://github.com/user-attachments/assets/ea0bbef2-7114-436d-ac2e-dbd3495c219b)
 
 ## Test 12
+The test below shows our Plex media server as a docker image, which hosts a copy of our milestone 1 video for playback. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/9IsSO5q.png)
 ![](https://i.imgur.com/3WYhwIi.png)
 
 ## Test 13
+The test below shows our created Domain Group Policy that allows W1 + W2 to remote desktop between one another. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/AXb5cnO.png)
 
 ## Test 14
+The test below shows our created Domain Group Policy that applies our corporate wallpaper to W1 + W2 + MGMT1. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/bet4iVJ.png)
 
 ## Test 15
