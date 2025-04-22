@@ -50,6 +50,7 @@ This test proves that Util has been successfully added to the domain and can be 
 ![](https://i.imgur.com/bet4iVJ.png)
 
 ## Test 15
+The test below shows our created a Domain group policy that moved W1 and W2 user profiles and home directories to the DFS share. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
 ![](https://i.imgur.com/L83AKOm.png)
 
 ## Test 16
