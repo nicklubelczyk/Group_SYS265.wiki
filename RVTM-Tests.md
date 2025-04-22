@@ -37,8 +37,9 @@ This test proves that Util has been successfully added to the domain and can be 
 ![image](https://github.com/user-attachments/assets/f658d60a-438b-433e-bf18-4a6d75f9068f)
 
 ## Test 11
-![image](https://github.com/user-attachments/assets/ea0bbef2-7114-436d-ac2e-dbd3495c219b)
+
 ![image](https://github.com/user-attachments/assets/19682faa-bbd1-44f6-a149-062b5ec822bd)
+![image](https://github.com/user-attachments/assets/ea0bbef2-7114-436d-ac2e-dbd3495c219b)
 
 ## Test 12
 The test below shows our Plex media server as a docker image, which hosts a copy of our milestone 1 video for playback. If you want to see the test in action, watch our video [here](https://github.com/nicklubelczyk/Group_SYS265/wiki/Milestone-Videos)
